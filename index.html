@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <!-- Enlace a la biblioteca W3.CSS para los estilos base -->
+    <link rel="stylesheet" href="https://w3schools.com">
+    <!-- Enlace a la hoja de estilos personalizada -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="w3-light-grey w3-flex w3-center w3-display-middle">
+
+    <div class="calculator-container w3-card-4">
+        <!-- Pantalla donde se muestra el resultado o la operación -->
+        <input type="text" id="display" class="w3-input w3-border w3-xxlarge w3-right-align" readonly>
+
+        <div class="w3-row">
+            <!-- Fila 1: Botón de limpiar y operadores -->
+            <button class="w3-col s3 btn-clear w3-button w3-xlarge" onclick="clearDisplay()">C</button>
+            <button class="w3-col s3 btn-operator w3-button w3-xlarge" onclick="appendOperator('/')">/</button>
+            <button class="w3-col s3 btn-operator w3-button w3-xlarge" onclick="appendOperator('*')">*</button>
+            <button class="w3-col s3 btn-operator w3-button w3-xlarge" onclick="appendOperator('-')">-</button>
+        </div>
+
+        <div class="w3-row">
+            <!-- Fila 2: Números 7, 8, 9 y suma -->
+            <button class="w3-col s3 btn-number w3-button w3-xlarge" onclick="appendNumber('7')">7</button>
+            <button class="w3-col s3 btn-number w3-button w3-xlarge" onclick="appendNumber('8')">8</button>
+            <button class="w3-col s3 btn-number w3-button w3-xlarge" onclick="appendNumber('9')">9</button>
+            <button class="w3-col s3 btn-operator w3-button w3-xlarge" onclick="appendOperator('+')">+</button>
+        </div>
+
+        <div class="w3-row">
+            <!-- Fila 3: Números 4, 5, 6 y espacio vacío (podrías agregar otro botón aquí) -->
+            <button class="w3-col s3 btn-number w3-button w3-xlarge" onclick="appendNumber('4')">4</button>
+            <button class="w3-col s3 btn-number w3-button w3-xlarge" onclick="appendNumber('5')">5</button>
+            <button class="w3-col s3 btn-number w3-button w3-xlarge" onclick="appendNumber('6')">6</button>
+            <button class="w3-col s3 w3-disabled w3-button w3-xlarge"></button>
+        </div>
+
+        <div class="w3-row">
+            <!-- Fila 4: Números 1, 2, 3 y el botón de igual -->
+            <button class="w3-col s3 btn-number w3-button w3-xlarge" onclick="appendNumber('1')">1</button>
+            <button class="w3-col s3 btn-number w3-button w3-xlarge" onclick="appendNumber('2')">2</button>
+            <button class="w3-col s3 btn-number w3-button w3-xlarge" onclick="appendNumber('3')">3</button>
+            <button class="w3-col s3 btn-equal w3-button w3-xlarge" onclick="calculate()">=</button>
+        </div>
+
+        <div class="w3-row">
+            <!-- Fila 5: Cero y punto decimal ocupando media pantalla cada uno -->
+            <button class="w3-col s6 btn-number w3-button w3-xlarge" onclick="appendNumber('0')">0</button>
+            <button class="w3-col s6 btn-number w3-button w3-xlarge" onclick="appendNumber('.')">.</button>
+        </div>
+    </div>
+
+    <!-- Enlace al archivo de lógica JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

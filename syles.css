@@ -1,0 +1,52 @@
+/* Establece un ancho máximo para la calculadora y centra los elementos */
+.calculator-container {
+    max-width: 400px;
+    width: 100%;
+}
+
+/* Estiliza la pantalla de la calculadora dándole un fondo oscuro y texto claro */
+#display {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    height: 60px;
+    pointer-events: none; /* Evita que el usuario escriba directamente con el teclado */
+}
+
+/* PERSONALIZACIÓN DE COLORES DE TECLAS */
+
+/* Colores para los números */
+.btn-number {
+    background-color: #f1f1f1; /* Gris claro */
+    color: #000;
+}
+.btn-number:hover {
+    background-color: #ddd !important; /* Gris un poco más oscuro al pasar el ratón */
+}
+
+/* Colores para los operadores */
+.btn-operator {
+    background-color: #ff9800; /* Naranja de W3.CSS */
+    color: #fff;
+}
+.btn-operator:hover {
+    background-color: #e68900 !important;
+}
+
+/* Color para el botón de limpiar (Clear) */
+.btn-clear {
+    background-color: #f44336; /* Rojo de W3.CSS */
+    color: #fff;
+}
+.btn-clear:hover {
+    background-color: #da190b !important;
+}
+
+/* Color para el botón de igual (Calculate) */
+.btn-equal {
+    background-color: #4CAF50; /* Verde de W3.CSS */
+    color: #fff;
+}
+.btn-equal:hover {
+    background-color: #388e3c !important;
+}
